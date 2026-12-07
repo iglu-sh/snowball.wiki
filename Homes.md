@@ -1,0 +1,1 @@
+Homes are used to dynamically create `homeConfigurations`.
